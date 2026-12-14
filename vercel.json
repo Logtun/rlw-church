@@ -2,7 +2,7 @@
   "cleanUrls": true,
   "redirects": [
     {
-      "source": "/:t(firsttimers|workers|birthdays|quiz|youth|records|graphics)",
+      "source": "/:t(firsttimers|workers|birthdays|quiz|youth|records|graphics|announcements)",
       "destination": "/:t/",
       "permanent": false
     }
@@ -13,15 +13,15 @@
       "destination": "https://rlw-church.sites.tab.bot/api/sermons"
     },
     {
-      "source": "/:t(firsttimers|workers|birthdays|quiz|youth|records|graphics)/",
+      "source": "/:t(firsttimers|workers|birthdays|quiz|youth|records|graphics|announcements)/",
       "destination": "https://rlw-church.sites.tab.bot/:t/"
     },
     {
-      "source": "/:t(firsttimers|workers|birthdays|quiz|youth|records|graphics)",
+      "source": "/:t(firsttimers|workers|birthdays|quiz|youth|records|graphics|announcements)",
       "destination": "https://rlw-church.sites.tab.bot/:t/"
     },
     {
-      "source": "/:t(firsttimers|workers|birthdays|quiz|youth|records|graphics)/:path(.*)",
+      "source": "/:t(firsttimers|workers|birthdays|quiz|youth|records|graphics|announcements)/:path(.*)",
       "destination": "https://rlw-church.sites.tab.bot/:t/:path"
     }
   ],
